@@ -4,7 +4,7 @@ The smart lock is made with the IBM cloud and arduino's. An ultrasonic sensor de
 
 Here are the guides to make this project work.
 
-[1. Setting up adruino for this project.](url)
+[1. Setting up adruino for this project.](https://github.com/vincelukkesen/Projectweek-IoT-Smartlock-Guides/blob/master/Guides/Ultrasonic_sensor_motor_guide.pdf)
 
 [2. Node-RED setup](https://github.com/vincelukkesen/Projectweek-IoT-Smartlock-Guides/blob/master/Guides/node-RED.pdf)
 
